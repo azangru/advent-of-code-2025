@@ -22,6 +22,6 @@ test('solvePart1', () => {
   assert.strictEqual(solvePart1(sampleInput), 3);
 });
 
-test.only('solvePart2', () => {
+test('solvePart2', () => {
   assert.strictEqual(solvePart2(sampleInput), 6);
 });
