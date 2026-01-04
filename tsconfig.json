@@ -5,6 +5,7 @@
     "esModuleInterop": true,
     "target": "es2024",
     "allowImportingTsExtensions": true,
-    "noEmit": true
+    "noEmit": true,
+    "strict": true
   }
 }
